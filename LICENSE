@@ -1,0 +1,22 @@
+Mortar binaries licence
+
+Copyright (c) 2026 Supatuck. All rights reserved.
+
+The files in this repository and attached to its releases are compiled artifacts of Mortar, which
+is proprietary software. It is not open source, and no part of it is licensed under the MIT
+licence or any other open-source licence, even where it is shipped inside, or downloaded by, a
+plugin that is.
+
+No licence is granted to copy, modify, decompile, publish, distribute, sublicense or sell these
+files, except:
+
+- they may be redistributed only as part of a PCX plugin (a plugin published by the owner), inside
+  it or downloaded by it at run time, unmodified; and
+- server owners who use such a plugin may use the Mortar it contains or downloads only as part of
+  that plugin, under that plugin's terms.
+
+Third-party code inside these files stays under its own licence; its notices are kept with it.
+
+These files are provided "as is", without warranty of any kind, express or implied. In no event
+shall the author be liable for any claim, damages or other liability arising from their use or from
+being unable to use them, to the extent the law allows.
